@@ -1,6 +1,6 @@
 # GitHub 仓库创建资料
 
-状态：本地准备稿；不表示远端仓库或 Release 已创建。
+状态：公开仓库及 `v2.9.0-beta.1` 预发布已创建；本文件保留创建资料与后续发行约定。
 
 - Owner：`fanjingtaoboy-dotcom`
 - Repository name：`dsh-hybrid-workspace-v2`

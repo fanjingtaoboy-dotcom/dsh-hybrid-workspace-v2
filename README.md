@@ -6,7 +6,7 @@
 
 本项目基于 [zuoyuan333/dsh-hybrid-workspace-v2](https://github.com/zuoyuan333/dsh-hybrid-workspace-v2) 的 MIT 授权代码，增加并维护跨会话关联体验；同时保留工作区路由、结构化记忆与管理面板。它仍是完整的 Hybrid 插件，不是仅包含一个按钮的独立插件。原作者版权见 [LICENSE](LICENSE)。
 
-> 当前为 `2.9.0-beta.1` 预发布候选。13 项自动化测试通过，包括实际插件 apply/pre-step 入口的四组合测试；真实 DSH 界面验收与公开下载验证尚未完成。验证范围见 [验收记录](docs/VERIFICATION.md)。
+> [v2.9.0-beta.1 预发布已上线](https://github.com/fanjingtaoboy-dotcom/dsh-hybrid-workspace-v2/releases/tag/v2.9.0-beta.1)。13 项自动化测试通过，包括实际插件 apply/pre-step 入口的四组合测试；GitHub CI 已通过。真实 DSH 界面和另一台机器安装尚未完成验收。验证范围见 [验收记录](docs/VERIFICATION.md)。
 
 ## 少复制一次背景，多推进一步工作
 
@@ -43,7 +43,13 @@
 
 ## 快速开始
 
-正式 Release 发布后，在 DSH 的「插件 → 添加插件」中使用对应发行包地址。源码开发安装可选择本插件目录，目录内应包含 package.json 与 cordis.patch.yml。
+在 DSH 的「插件 → 添加插件」中填入以下预发布安装包地址：
+
+```text
+https://github.com/fanjingtaoboy-dotcom/dsh-hybrid-workspace-v2/releases/download/v2.9.0-beta.1/dsh-hybrid-workspace-v2-2.9.0-beta.1.tgz
+```
+
+也可以从 [Release 页面](https://github.com/fanjingtaoboy-dotcom/dsh-hybrid-workspace-v2/releases/tag/v2.9.0-beta.1) 下载并解压，安装包含 package.json 与 cordis.patch.yml 的目录。校验和随发行提供。
 
 由 DSH 插件管理器完成安装和启用，按它返回的应用状态处理；需要时刷新页面。不要执行旧版脚本直接改 profile。此分支尚未确认被社区市场收录，不要将同名上游包当成本分支发行。
 

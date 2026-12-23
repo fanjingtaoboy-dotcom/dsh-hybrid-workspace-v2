@@ -1,6 +1,11 @@
 # 2.9.0-beta.1 验收记录
 
-状态：预发布候选；尚未上传 GitHub。未完成真实 GUI 和另一台机器安装验收。
+状态：已发布为 GitHub Prerelease。未完成真实 GUI 和另一台机器安装验收。
+
+- 源码标签：`v2.9.0-beta.1`，发行对应提交 `7c7f35e`。
+- GitHub CI：[51269704134](https://github.com/fanjingtaoboy-dotcom/dsh-hybrid-workspace-v2/actions/runs/51269704134)，结果 success。
+- GitHub 发行附件 SHA-256 与本地候选包一致：`39c0ce9b2f13c8a314149199bb17a9b80ce655cea1aad710eeb57a9aa9d260a1`。
+- main 中的发布状态文档随后更新；已发布标签和附件不覆盖。
 
 ## 已验证
 
