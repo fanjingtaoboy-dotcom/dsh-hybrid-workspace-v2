@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+*.tgz
+*.log
+.env
+.env.*
+.local/
+coverage/
+state.json
+trace.jsonl
+*.bak
+# 本地历史维护资料不进入公开仓库；仍保留在工作区。
+docs/PROFILE-CLEANUP.md
+docs/RESEARCH-v2.md
+scripts/install.mjs
+scripts/restart-dsh.py
